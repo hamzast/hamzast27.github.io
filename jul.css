@@ -1,0 +1,418 @@
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f3f8fa;
+    margin: 0px;
+}
+
+
+h1 {
+    color: #3b306b; 
+    font-size: 28px;
+    font-weight: 500; 
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+
+h2 {
+    color: #2f90a8; 
+    font-size: 54px;
+    font-weight: 500; 
+    margin-left: 135px;
+    margin-top:100PX;
+  
+}
+
+
+
+img {
+    display: block;
+    margin-left: 0;
+    max-width: 500px; 
+    height: auto;
+    margin-right: 50px;
+    
+}
+
+
+.specs-grid {
+    display: grid;
+   
+    grid-template-columns: 1fr 1fr; 
+   
+    gap: 1px; 
+    
+    gap: 10px;
+
+    
+}
+
+
+.spec-item {
+    padding: 15px 20px;
+    background-color: #e2ecf8; 
+    border-bottom: 1px solid #e0e6f0;
+    border-right: 1px solid #e0e6f0; 
+
+    width: 550px;
+    
+}
+
+
+.spec-item:nth-child(even) {
+    border-right: none;
+}
+
+
+.specs-grid > div:nth-last-child(-n + 2) {
+    border-bottom: none;
+}
+
+
+.label {
+    color: #3b306b;
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 5px; 
+}
+
+
+.value {
+    color: #000000; 
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+
+
+.specs-container{
+margin-right: 800px;
+margin-top: -70px;
+
+
+
+
+}
+
+.orden {
+    display: flex;
+   
+    flex-direction: row; 
+   
+    align-items: flex-start; 
+    gap: 30px; 
+    max-width: 1200px;
+    margin-left: 50px;
+   
+    padding: 0 20px;
+}
+
+
+.Especificaciones{
+
+margin-top:-20px; 
+margin-bottom: 80px;
+
+
+
+}
+
+
+
+
+
+
+
+header{
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+color: #88A0FF;
+height: 90px;
+justify-content: space-between;
+align-items: center;
+background-color: #e1ebff;
+padding-right: 20px;
+padding-left: 20px;
+border: 2px solid rgb(142, 168, 203);
+margin-right: 20px;
+display : flex
+
+}
+.nombre-empresa{
+color: #aeb8ea;
+margin-top:30px;
+color: #5b75dd;
+margin-left: 200px;
+font-size: 45px;
+    display : flex;
+    
+    
+}
+.logo{
+
+align-items: center;
+
+display : flex
+}
+
+.logo img{
+
+height: 75px;
+margin-right: 200px;
+
+
+}
+
+
+
+
+
+
+nav .link{
+padding: 10px;
+padding-right: 40px;
+padding-left: 40px;
+margin-left: 40px;
+
+background-color:#a8b0ff ;
+border-radius: 15px;
+}
+nav{
+
+    margin-right: 50px;
+   
+}
+nav a{
+text-decoration: none;
+color: black;   
+ 
+}
+
+
+
+
+
+
+.footer {
+   
+    padding: 30px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid #8ea8cb;
+    margin-top: 40px;
+    background-color: #000000;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-socials img {
+    width: auto;
+    height: 60px;
+    border-radius: 10px;
+    transition: transform 0.2s;
+}
+
+.footer-socials img:hover {
+    transform: scale(1.15);
+}
+
+.footer-legal a {
+    text-decoration: none;
+    color: #c0c7e8;
+    font-size: 18px;
+    margin-right: 50px;
+}
+
+.footer-legal a:hover {
+    text-decoration: underline;
+}
+
+.insta img{
+margin-top: 10px;
+margin-left: 20px;
+height: 40px;
+}
+
+.reservat{
+
+  color: #c0c7e8;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1024px) {
+    
+    
+    .nombre-empresa {
+        font-size: 35px;
+    }
+    .logo img {
+        margin-right: 10px; 
+    }
+    nav .link {
+        padding: 10px 20px;
+        margin-left: 10px;
+    }
+
+   
+    .orden {
+        flex-direction: column; 
+        margin: 20px auto;
+        max-width: 95%;
+        margin-left: auto;
+    }
+
+   
+    img {
+        max-width: 90%;
+        margin: 0 auto 30px auto; 
+        margin-right: 0;
+    }
+    
+    h2 {
+        font-size: 40px;
+        margin-left: 0;
+        text-align: center;
+        margin-top: 50px;
+    }
+
+    
+    .specs-container {
+        margin-top: 0;
+    }
+    .spec-item {
+        width: 100%; 
+        box-sizing: border-box;
+    }
+
+   
+    .footer-legal a {
+        margin-right: 20px;
+        font-size: 16px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    
+    body {
+        padding-top: 0; 
+    }
+
+   
+    header {
+        position: static;
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+        border: none;
+    }
+    .logo, .nombre-empresa {
+        justify-content: center;
+        margin: 0;
+    }
+    .logo img {
+        height: 60px;
+        margin-right: 10px;
+    }
+    .nombre-empresa {
+        font-size: 30px;
+    }
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 10px 0 5px 0;
+    }
+    nav .link {
+        padding: 8px 15px;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+   
+    h1 {
+        font-size: 24px;
+    }
+    h2 {
+        font-size: 32px;
+        text-align: center;
+        margin-top: 30px;
+    }
+
+  
+    .orden {
+        padding: 0 10px;
+        margin: 10px auto;
+    }
+
+   
+    img {
+        max-width: 100%;
+        margin: 0 auto 20px auto;
+        margin-right: 0;
+    }
+
+
+    .specs-grid {
+        grid-template-columns: 1fr; 
+        gap: 0;
+       
+       
+
+    }
+    .spec-item {
+        border-right: none !important;
+        border-bottom: 1px solid #e0e6f0;
+        width: 100%;
+        padding: 10px 15px;
+    }
+    .specs-grid > div:last-child {
+        border-bottom: none;
+    }
+
+   
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        padding: 20px 10px;
+    }
+    .footer-socials img {
+        height: 35px;
+    }
+    .footer-legal a {
+        display: block;
+        margin: 5px 0;
+        font-size: 14px;
+    }
+    .reservat {
+        order: 1; 
+        font-size: 12px;
+    }
+}
+
+
+
